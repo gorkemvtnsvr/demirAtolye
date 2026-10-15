@@ -1,0 +1,37 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch"
+    ],
+    "deny": [
+      "Bash",
+      "PowerShell",
+      "Read(//c/Users/gorke/Desktop/agentWork/**)",
+      "Edit(//c/Users/gorke/Desktop/agentWork/**)",
+      "Read(//c/Users/gorke/Documents/Obsidian Vault/**)",
+      "Edit(//c/Users/gorke/Documents/Obsidian Vault/**)",
+      "Read(~/.claude/projects/**)",
+      "Edit(~/.claude/**)",
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(./secrets/**)",
+      "Edit(./secrets/**)",
+      "Edit(./.claude/**)",
+      "Edit(./CLAUDE.md)",
+      "Edit(./EKIP.md)",
+      "Edit(./betikler/**)",
+      "Edit(./istemler/**)"
+    ]
+  },
+  "env": {
+    "CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "60"
+  },
+  "hooks": {
+    "SubagentStart": [
+      { "hooks": [ { "type": "command", "command": "python \"$CLAUDE_PROJECT_DIR/betikler/olay_kancasi.py\"", "timeout": 10 } ] }
+    ],
+    "SubagentStop": [
+      { "hooks": [ { "type": "command", "command": "python \"$CLAUDE_PROJECT_DIR/betikler/olay_kancasi.py\"", "timeout": 10 } ] }
+    ]
+  }
+}

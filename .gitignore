@@ -1,0 +1,16 @@
+# Sırlar — ASLA commitleme
+.env
+.env.*
+secrets/
+token*.json
+*credentials*.json
+
+# Çalışma verisi ve agentWork'ten gelen kopyalar
+veri/
+girdiler/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
