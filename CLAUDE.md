@@ -39,7 +39,7 @@ Ayrıntılı usul `istemler/tartisma.md`'dedir. Özet:
 Görkem bir proje getirir / izci aday önerir
   → Şef  projeler/<proje>/ klasörünü _sablon'dan açar, soruyu netleştirir
   → Tur 1 (paralel): arastirmaci (durum tespiti) · proje-izci (benzer projeler)
-  → Tur 2 (paralel): mekanik-donanim · yazilim-yz  → her biri 2-3 yöntem + ödünleşim
+  → Tur 2 (paralel): mekanik-donanim · elektronik · yazilim-yz  → her biri 2-3 yöntem + ödünleşim
   → Tur 3: seytanin-avukati  → risk, maliyet, zayıf nokta, "neden olmaz"
   → Tur 4: Şef sentez + öneri  → KARAR GÖRKEM'İNDİR
   → karar kaydı  → kararlar/gunluk/<tarih>.md (Görkem onayladıktan sonra, Şef yazar)

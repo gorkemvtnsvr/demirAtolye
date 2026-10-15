@@ -11,7 +11,7 @@ Bu dosya talimattır; yalnızca Görkem'in isteğiyle değişir.
 | Tur | Kim | Girdi | Çıktı (projeler/<ad>/tartisma/<tarih>-<ajan>.md) |
 |---|---|---|---|
 | 1 | arastirmaci, proje-izci (paralel) | Soru + kapsam | Durum tespiti, benzer 3-5 proje, linkler |
-| 2 | mekanik-donanim, yazilim-yz (paralel) | Tur 1 özetleri | Her biri 2-3 yöntem; tablo: yöntem, neden, zorluk, maliyet, risk |
+| 2 | mekanik-donanim, elektronik, yazilim-yz (paralel) | Tur 1 özetleri | Her biri 2-3 yöntem; tablo: yöntem, neden, zorluk, maliyet, risk; mekanik+elektronik "Arayüz" bölümü |
 | 3 | seytanin-avukati | Tur 2 özetleri | En zayıf 3 nokta, en olası başarısızlık, daha ucuz yol var mı |
 | 4 | Şef | Hepsi | Sentez: önerilen yöntem + gerekçe + açık sorular. Görkem'e sorulur. |
 | 5 | Şef | Görkem'in onayı | Karar kaydı `kararlar/gunluk/<tarih>.md` (aşağıda) — proje-mimari'den ÖNCE |

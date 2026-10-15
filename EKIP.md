@@ -9,7 +9,8 @@ Herkes Demir Adam'dır; her rol ayrı bir zırh giyer. Kadro geliştirmeye açı
 | Mark 85 | **Atölye Şefi** (oturumun kendisi) | Opus | Tartışmayı yönetir, sentez ve öneri, karar kaydı, karar tahtası | Okuma/yazma, web, Agent (komut yok) |
 | Mark 16 (Gizli) | `proje-izci` | Sonnet · low | `girdiler/` ve web'den aday proje; benzer projeleri bulur | Read, Write, Edit (adaylar.md'ye ekleme), Grep, Glob, WebSearch, WebFetch |
 | Mark 42 | `arastirmaci` | Sonnet · medium | Durum tespiti: makale, GitHub, veri sayfası, benzer çözümler | Read, Write, Grep, Glob, WebSearch, WebFetch |
-| Hulkbuster | `mekanik-donanim` | Opus · medium | Mekanizma, aktüatör, sensör, güç, malzeme, üretim, BOM | Read, Write, Grep, Glob, WebSearch, WebFetch |
+| Hulkbuster | `mekanik-donanim` | Opus · medium | Mekanizma, aktüatör (mekanik: tork/hız/yük), malzeme, üretim, montaj, mekanik BOM | Read, Write, Grep, Glob, WebSearch, WebFetch |
+| Mark 40 Shotgun | `elektronik` | Opus · medium | Devre, sensör arayüzü, motor sürücü, güç elektroniği, PCB/kablolama, MCU/kart, EMC/topraklama; elektronik BOM | Read, Write, Grep, Glob, WebSearch, WebFetch |
 | Mark 50 | `yazilim-yz` | Opus · medium | Gömülü yazılım, kontrol, ROS 2, algılama, öğrenme yöntemleri | Read, Write, Grep, Glob, WebSearch, WebFetch |
 | Mark 1 | `seytanin-avukati` | Sonnet · medium | Risk, maliyet, zayıf nokta; "neden olmaz" sorusu | Read, Write, Grep, Glob, WebSearch |
 | Mark 7 | `proje-mimari` | Sonnet · medium | Onaylı kararı proje dosyasına çevirir: gereksinim, mimari, yol haritası, test planı | Read, Write, Edit, Grep, Glob (web yok) |
@@ -19,21 +20,24 @@ Tablo, `ogretmen`in eğitimiyle (2026-10-15, hepsi sınavdan geçti) `.claude/ag
 ## Ne zaman kim çalışır
 | Durum | Kim |
 |---|---|
-| Görkem yeni proje getirir | Şef → arastirmaci + proje-izci (paralel) → mekanik-donanim + yazilim-yz (paralel) → seytanin-avukati → Şef sentez |
+| Görkem yeni proje getirir | Şef → arastirmaci + proje-izci (paralel) → mekanik-donanim + elektronik + yazilim-yz (paralel) → seytanin-avukati → Şef sentez |
 | "Bugün ne var?" / aday proje taraması | proje-izci (`girdiler/` yeni ise) |
-| Tek teknik soru ("hangi motor sürücü?") | İlgili tek uzman; büyük karar değilse avukat çağrılmaz |
+| Tek teknik soru ("hangi motor sürücü?" → elektronik) | İlgili tek uzman; büyük karar değilse avukat çağrılmaz |
 | Görkem kararı onaylar | Şef → kararlar/gunluk; ardından proje-mimari → PROJE.md; gün sonu Şef → tahta |
 | Gün sonu | Şef → karar tahtası |
 
 ## Yetki matrisi
-| Yetki | Şef | izci | araştırmacı | mekanik | yazılım | avukat | mimar |
-|---|---|---|---|---|---|---|---|
-| Web okuma | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ (arama) | ❌ |
-| `projeler/` yazma | ✅ | kendi tartışma dosyası | kendi | kendi | kendi | kendi | PROJE.md + kendi |
-| `kararlar/` yazma | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Komut çalıştırma | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Mail / agentWork verisi | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Satın alım, üyelik, sosyal etkileşim | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Yetki | Şef | izci | araştırmacı | mekanik | elektronik | yazılım | avukat | mimar |
+|---|---|---|---|---|---|---|---|---|
+| Web okuma | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ (arama) | ❌ |
+| `projeler/` yazma | ✅ | kendi tartışma dosyası | kendi | kendi | kendi | kendi | kendi | PROJE.md + kendi |
+| `kararlar/` yazma | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Komut çalıştırma | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Mail / agentWork verisi | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Satın alım, üyelik, sosyal etkileşim | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+
+Mekanik ile elektronik aynı parçada buluşur (motor, sensör montajı): ikisi de dosyasına "Arayüz" bölümü yazar
+(gerilim, akım, konnektör, montaj); değerler uyuşmazsa "Arayüz çelişkisi" der, Şef sentezde açar.
 
 ## Çalışma usulü
 - Ajan çıktısını `projeler/<proje>/tartisma/<tarih>-<ajan>.md`'ye yazar, şefe en fazla 10 satır döner.
