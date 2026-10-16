@@ -8,12 +8,12 @@ Herkes Demir Adam'dır; her rol ayrı bir zırh giyer. Kadro geliştirmeye açı
 |---|---|---|---|---|
 | Mark 85 | **Atölye Şefi** (oturumun kendisi) | Opus | Tartışmayı yönetir, sentez ve öneri, karar kaydı, karar tahtası | Okuma/yazma, web, Agent (komut yok) |
 | Mark 16 (Gizli) | `proje-izci` | Sonnet · low | `girdiler/` ve web'den aday proje; benzer projeleri bulur | Read, Write, Edit (adaylar.md'ye ekleme), Grep, Glob, WebSearch, WebFetch |
-| Mark 42 | `arastirmaci` | Sonnet · medium | Durum tespiti: makale, GitHub, veri sayfası, benzer çözümler | Read, Write, Grep, Glob, WebSearch, WebFetch |
+| Mark 39 Gemini | `arastirmaci` | Sonnet · medium | Durum tespiti: makale, GitHub, veri sayfası, benzer çözümler | Read, Write, Grep, Glob, WebSearch, WebFetch |
 | Hulkbuster | `mekanik-donanim` | Opus · medium | Mekanizma, aktüatör (mekanik: tork/hız/yük), malzeme, üretim, montaj, mekanik BOM | Read, Write, Grep, Glob, WebSearch, WebFetch |
 | Mark 40 Shotgun | `elektronik` | Opus · medium | Devre, sensör arayüzü, motor sürücü, güç elektroniği, PCB/kablolama, MCU/kart, EMC/topraklama; elektronik BOM | Read, Write, Grep, Glob, WebSearch, WebFetch |
-| Mark 50 | `yazilim-yz` | Opus · medium | Gömülü yazılım, kontrol, ROS 2, algılama, öğrenme yöntemleri | Read, Write, Grep, Glob, WebSearch, WebFetch |
+| Silver Centurion | `yazilim-yz` | Opus · medium | Gömülü yazılım, kontrol, ROS 2, algılama, öğrenme yöntemleri | Read, Write, Grep, Glob, WebSearch, WebFetch |
 | Mark 1 | `seytanin-avukati` | Sonnet · medium | Risk, maliyet, zayıf nokta; "neden olmaz" sorusu | Read, Write, Grep, Glob, WebSearch |
-| Mark 7 | `proje-mimari` | Sonnet · medium | Onaylı kararı proje dosyasına çevirir: gereksinim, mimari, yol haritası, test planı | Read, Write, Edit, Grep, Glob (web yok) |
+| Mark 38 Igor | `proje-mimari` | Sonnet · medium | Onaylı kararı proje dosyasına çevirir: gereksinim, mimari, yol haritası, test planı | Read, Write, Edit, Grep, Glob (web yok) |
 
 Tablo, `ogretmen`in eğitimiyle (2026-10-15, hepsi sınavdan geçti) `.claude/agents/<ajan>.md`'deki kesin hâlle uyumludur.
 
