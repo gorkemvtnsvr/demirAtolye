@@ -14,11 +14,16 @@
       "Edit(~/.claude/**)",
       "Read(./.env)",
       "Read(./.env.*)",
+      "Edit(./.env)",
+      "Edit(./.env.*)",
+      "Read(./token*.json)",
+      "Edit(./token*.json)",
       "Read(./secrets/**)",
       "Edit(./secrets/**)",
       "Edit(./.claude/**)",
       "Edit(./CLAUDE.md)",
       "Edit(./EKIP.md)",
+      "Edit(./SEF.md)",
       "Edit(./betikler/**)",
       "Edit(./istemler/**)"
     ]
