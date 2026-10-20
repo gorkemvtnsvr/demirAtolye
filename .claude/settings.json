@@ -6,8 +6,8 @@
     "deny": [
       "Bash",
       "PowerShell",
-      "Read(//c/Users/gorke/Desktop/agentWork/**)",
-      "Edit(//c/Users/gorke/Desktop/agentWork/**)",
+      "Read(//c/Users/gorke/Desktop/Ekipler/agentWork/**)",
+      "Edit(//c/Users/gorke/Desktop/Ekipler/agentWork/**)",
       "Read(//c/Users/gorke/Documents/Obsidian Vault/**)",
       "Edit(//c/Users/gorke/Documents/Obsidian Vault/**)",
       "Read(~/.claude/projects/**)",

@@ -9,7 +9,7 @@ Kadro, zırhlar ve yetkiler **EKIP.md**'de; üslup ve öncelikler **SEF.md**'de 
 @SEF.md
 **Tüm çalışma Türkçe:** dosya adları, kod, yorumlar, raporlar. İngilizce yok (alıntılanan kaynak adları hariç).
 
-Bu atölye, `C:\Users\gorke\Desktop\agentWork` (Örümcek ekibi: mail, takvim, brifing) ile aynı Ajan Ofisi
+Bu atölye, `C:\Users\gorke\Desktop\Ekipler\agentWork` (Örümcek ekibi: mail, takvim, brifing) ile aynı Ajan Ofisi
 uygulamasından açılır ama **ayrı bir bölmedir**: burada mail, takvim ve Telegram yoktur.
 
 ## ANAYASA (asla ihlal edilmez)
